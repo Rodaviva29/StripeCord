@@ -31,5 +31,5 @@ Please check the [Wiki / Docs](https://github.com/Rodaviva29/StripeCord/wiki) to
 
 ---
 
-We hope you enjoy using Stripe Cord. If you have any questions or issues, feel free to contact me on Discord (prefereble) or via chat in https://chung-jf.me. My Discord nickname is `Rodaviva`.
+We hope you enjoy using Stripe Cord. If you have any questions or issues, feel free to contact me on Discord (prefereble) or via chat in https://chung.pt. My Discord nickname is `Rodaviva`.
 
